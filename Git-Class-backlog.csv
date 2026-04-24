@@ -1,0 +1,21 @@
+﻿ID,Feature,Story,Description,Criteria to accept,Priority,Story Points
+1,Create Task,"En tant qu'utilisateur, je veux créer une tâche afin d'organiser mon travail",Add task with title/description,Titre requis ; Tâche enregistrée ; Apparaît dans la liste,High,3
+2,Edit Task,"En tant qu'utilisateur, je veux modifier une tâche afin de corriger ou mettre à jour",Edit existing task,Modifications enregistrées ; Mise à jour immédiate,High,2
+3,Delete Task,"En tant qu'utilisateur, je veux supprimer une tâche inutile",Delete task,Tâche supprimée ; Confirmation affichée,High,2
+4,Mark Complete,"En tant qu'utilisateur, je veux marquer une tâche comme terminée",Complete task,Statut mis à jour ; Distinction visuelle,High,1
+5,Sidebar Categories,"En tant qu'utilisateur, je veux filtrer par catégorie",Sidebar filtering,Liste de filtres au clic correcte,High,3
+6,Add Category,"En tant qu'utilisateur, je veux créer une catégorie",Add category,Catégorie enregistrée ; Apparaît dans la barre latérale,Medium,2
+7,Due Date,"En tant qu'utilisateur, je veux ajouter une date limite",Add due date,Date enregistrée ; Visible ; Triable,High,3
+8,Priority Levels,"En tant qu'utilisateur, je veux définir une priorité",Set priority,Priorité affichée ; Triable,High,2
+9,Search Tasks,"En tant qu'utilisateur, je veux rechercher une tâche",Search,Résultats correspondant au mot-clé,Medium,3
+10,Filter Status,"En tant qu'utilisateur, je veux filtrer par statut",Filter completed/pending,Filtrage correct,Medium,2
+11,Drag Drop,"En tant qu'utilisateur, je veux réorganiser mes tâches",Drag & drop,Ordre conservé,Medium,5
+12,Notifications,"En tant qu'utilisateur, je veux recevoir des rappels",Notifications,Rappel déclenché avant la date d'échéance,Medium,5
+13,Dark Mode,"En tant qu'utilisateur, je veux activer le mode sombre",Theme toggle,Changement de thème de l'interface utilisateur,Low,1
+14,Auth,"En tant qu'utilisateur, je veux me connecter",Login/signup,Authentification fonctionnelle ; Session conservée,High,5
+15,Cloud Sync,"En tant qu'utilisateur, je veux synchroniser mes tâches",Sync,Données cohérentes sur tous les appareils,Medium,8
+16,Tags,"En tant qu'utilisateur, je veux taguer mes tâches",Tags,Étiquettes enregistrées ; Filtrables,Medium,3
+17,Bulk Actions,"En tant qu'utilisateur, je veux agir sur plusieurs tâches",Bulk select,Actions multiples appliquées correctement,Medium,4
+18,Sorting,"En tant qu'utilisateur, je veux trier mes tâches",Sort,Tri fonctionnel selon les critères,Medium,2
+19,Notes,"En tant qu'utilisateur, je veux ajouter des notes",Notes,Notes enregistrées dans la tâche,Low,2
+20,Export,"En tant qu'utilisateur, je veux exporter mes tâches",Export,Fichier généré (CSV/PDF),Low,3
